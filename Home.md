@@ -1,3 +1,3 @@
-# Welcome to the tiddlywiki wiki!
+# Welcome to my wiki!
 
 Just checking this out..
